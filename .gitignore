@@ -1,0 +1,4 @@
+hotmobs/dist/
+__pycache__/
+hotmobs/leads.db
+.netlify/
